@@ -1,8 +1,4 @@
-# SoundCloud Clone
-
-## Database Schema Design
-
-![soundcloud-database-schema](../assets/soundcloud_dbdiagram.png)
+# MusicCloud
 
 ## API Documentation
 
