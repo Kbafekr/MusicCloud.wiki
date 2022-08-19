@@ -1,27 +1,29 @@
-    store = {
-    session: {},
-    songDetail: {
-        songId: {
-                songData,
-                user: {userData of author},
-                album: {
-                    albumData,
-                    user: {userData of author}
-                }
-                comments: {
-                    commentId: {
-                            commentData,
-                            user: {userData of author}
-                    },
-                    optionalOrderedList: []
-                }
+       store = {
+        session: {
+        user: {
+            id,
+            firstName,
+            lastName,
+            userName,
+            email
         }
-    },
-    allAlbums: {
-        albumId: {
-            albumData,
-            user: {userData of author}
+        songs: {
+            songId: {
+                    id,
+                    userId,
+                    albumId,
+                    title,
+                    description,
+                    url,
+                    imageurl
+            }
         },
-        optionalOrderedList: []
+        playlists: {
+            playlistId: {
+                id,
+                userId,
+                name,
+                imageurl
+            },
+        }
     }
-}
