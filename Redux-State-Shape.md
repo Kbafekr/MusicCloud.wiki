@@ -1,11 +1,11 @@
-store = {
-     session: { 
-        user: {
-           id,
-           firstName,    
-           lastName, 
-           userName,
-           email
-              },
-        songs: {}.
-        playlists: {}  
+`store = {`
+     `session: { `
+        `user: {`
+           `id,`
+           `firstName,    `
+           `lastName, `
+           `userName,`
+           `email`
+              `},`
+        `songs: {}.`
+        `playlists: {}  `
