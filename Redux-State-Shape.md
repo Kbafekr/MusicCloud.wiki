@@ -18,11 +18,11 @@
                     imageurl
             }
         },
-        playlists: {
-            playlistId: {
+        albums: {
+            albumId: {
                 id,
-                userId,
-                name,
+                title,
+                description,
                 imageurl
             },
         }
