@@ -1,13 +1,13 @@
 ## 1. Songs
 
-* User can search for songs.
-* User can create songs.
-* User can edit songs.
-* User can delete songs.
+* Users can create songs.
+* Users can listen to their songs.
+* Users can edit their songs.
+* Users can delete their songs.
 
-## 2. Playlists
+## 2. Albums
 
-* User can create a playlist.
-* User can search for their playlists.
-* User can edit their playlists.
-* User can delete their playlists.
+* Users can create an album.
+* Users can listen to their albums.
+* Users can edit their albums.
+* Users can delete their albums.
