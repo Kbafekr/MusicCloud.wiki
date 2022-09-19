@@ -25,5 +25,14 @@
                 description,
                 imageurl
             },
+songPlayer: {
+    currentSong: { songData }
+    currentPlaylist: {
+      playlistData,
+      Songs : {
+        songsData
+      }
+    }
+  },
         }
     }
