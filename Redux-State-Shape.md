@@ -25,6 +25,16 @@
                 description,
                 imageurl
             },
+         comments: {
+            commentId: {
+                User: {id, username, imageUrl},
+                body,
+                createdAt,
+                id,
+                songId,
+                updatedAt,
+                userId,
+            },
         songPlayer: {
             currentSongUrl: { songUrl }
         currentPlaylist: {
